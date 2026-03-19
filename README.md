@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # Smart Home Management UI
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# Smart-Home-FE
+>>>>>>> bb217135abe4ff5d5703b12a0b8fff7094a12db6
